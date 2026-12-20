@@ -81,3 +81,15 @@ Le processus de travail suit les étapes suivantes :
 5. Présenter les modifications pour revue.
 6. Corriger les éventuelles observations.
 7. Fusionner les changements validés dans `main`.
+
+## 7. Validation avant fusion
+
+Avant toute fusion dans la branche principale, les conditions suivantes doivent être respectées :
+
+- La branche de travail doit être à jour avec les dernières modifications de `main`.
+- Les modifications doivent être examinées par un autre contributeur.
+- Les observations issues de la revue doivent être traitées.
+- Les éventuels conflits doivent être résolus.
+- Le dépôt doit être dans un état cohérent et sans erreur.
+
+La fusion est autorisée uniquement après validation de ces conditions.
