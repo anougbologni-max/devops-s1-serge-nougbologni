@@ -67,3 +67,17 @@ Une tâche est considérée comme terminée lorsque :
 - La fusion dans `main` est effectuée.
 - Le dépôt distant est synchronisé.
 - Les vérifications nécessaires ont été réalisées.
+
+## 6. Processus de collaboration
+
+Chaque contributeur doit travailler sur une branche dédiée à sa tâche.
+
+Le processus de travail suit les étapes suivantes :
+
+1. Récupérer les dernières modifications de la branche principale.
+2. Créer une branche adaptée à la tâche.
+3. Réaliser les modifications nécessaires.
+4. Effectuer des commits atomiques avec des messages explicites.
+5. Présenter les modifications pour revue.
+6. Corriger les éventuelles observations.
+7. Fusionner les changements validés dans `main`.
